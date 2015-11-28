@@ -1,1 +1,1 @@
-Welcome to the active_merchant_pay2go wiki!
+- [Rails 購物車相關觀念文章蒐集](https://github.com/imgarylai/active_merchant_pay2go/wiki/Rails-購物車相關觀念文章蒐集)
