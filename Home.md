@@ -1,2 +1,2 @@
-- [Rails 購物車相關觀念文章蒐集](https://github.com/imgarylai/active_merchant_pay2go/wiki/Rails-購物車相關觀念文章蒐集)
 - [active_merchant_pay2go 使用範例教學](https://github.com/imgarylai/active_merchant_pay2go/wiki/active_merchant_pay2go-使用範例教學)
+- [Rails 購物車相關觀念文章蒐集](https://github.com/imgarylai/active_merchant_pay2go/wiki/Rails-購物車相關觀念文章蒐集)
