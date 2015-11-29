@@ -6,6 +6,7 @@
 - [Rails串接歐付寶 使用ez_allpay gem](http://webtsai.blogspot.tw/2014/11/rails-ezallpay-gem.html)
 - [那些年，我們一起搞的金流](http://www.slideshare.net/amouro/ss-24081710)
 - [歐付寶與智付寶的結帳差異](https://cloudwp.pro/blog/compare-allpay-and-pay2go/)
+
 ### English
 - [Process Payments with Paypal in Rails, Part 1 – Basic Checkou](https://launchschool.com/blog/basic-paypal-checkout-processing-in-rails)
 - [Process Payments with Paypal in Rails, Part 2 – Charge Credit Cards](https://launchschool.com/blog/paypal-payments-with-credit-cards)
